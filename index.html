@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Talay</title>
+<meta name="description" content="Maison Talay adlı lüks ev kokusu markasının web sitesi. Ziyaretçi marka hikâyesini okur, kalıcı ve kutlama koleksiyonlarındaki yedi kokuyu inceler, ürün ve fiyatları seçip ön sipariş listesine ekler. Krem, siyah ve pirinç renklerinde, ince Montserrat yazılı, parfümeri butiği havasında bir tanıtım sitesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin, ağırbaşlı, parfümeri butiği; az kelime, çok hava
+   IDEA: bir parfüm evinin vitrini ve kartvizit kutusu; nehirler denize akar
+   PICTURE: fasetli Saba şişeleri, traverten raf, pirinç kapaklar
+   COLOUR/TYPE: krem #F6F0E4, siyah #141414, pirinç #B08D57; Montserrat Light geniş aralık logo, Cormorant italik alıntılar
+   LAYOUT: tam genişlik bantlar, krem ve siyah dönüşümlü, içerik 1240px */
+:root{color-scheme:light;--bg:#F6F0E4;--ink:#141414;--soft:#5d554b;--brass:#B08D57;--lb:#C9A86E;--sand:#EDE3D1;--line:#d9ccb4;--dk:#141414;--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24'%3E%3Cpath d='M0.0 12.00 L2.0 12.07 L4.0 12.27 L6.0 12.57 L8.0 12.95 L10.0 13.37 L12.0 13.80 L14.0 14.21 L16.0 14.57 L18.0 14.83 L20.0 14.97 L22.0 14.98 L24.0 14.82 L26.0 14.50 L28.0 14.01 L30.0 13.37 L32.0 12.58 L34.0 11.69 L36.0 10.72 L38.0 9.72 L40.0 8.72 L42.0 7.78 L44.0 6.93 L46.0 6.23 L48.0 5.71 L50.0 5.41 L52.0 5.35 L54.0 5.54 L56.0 5.99 L58.0 6.69 L60.0 7.63 L62.0 8.77 L64.0 10.08 L66.0 11.51 L68.0 13.00 L70.0 14.51 L72.0 15.96 L74.0 17.31 L76.0 18.49 L78.0 19.47 L80.0 20.18 L82.0 20.61 L84.0 20.73 L86.0 20.53 L88.0 20.01 L90.0 19.20 L92.0 18.12 L94.0 16.80 L96.0 15.31 L98.0 13.69 L100.0 12.00 L102.0 10.31 L104.0 8.69 L106.0 7.20 L108.0 5.88 L110.0 4.80 L112.0 3.99 L114.0 3.47 L116.0 3.27 L118.0 3.39 L120.0 3.82 L122.0 4.53 L124.0 5.51 L126.0 6.69 L128.0 8.04 L130.0 9.49 L132.0 11.00 L134.0 12.49 L136.0 13.92 L138.0 15.23 L140.0 16.37 L142.0 17.31 L144.0 18.01 L146.0 18.46 L148.0 18.65 L150.0 18.59 L152.0 18.29 L154.0 17.77 L156.0 17.07 L158.0 16.22 L160.0 15.28 L162.0 14.28 L164.0 13.28 L166.0 12.31 L168.0 11.42 L170.0 10.63 L172.0 9.99 L174.0 9.50 L176.0 9.18 L178.0 9.02 L180.0 9.03 L182.0 9.17 L184.0 9.43 L186.0 9.79 L188.0 10.20 L190.0 10.63 L192.0 11.05 L194.0 11.43 L196.0 11.73 L198.0 11.93 L200.0 12.00' fill='none' stroke='%23B08D57' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");--wave-l:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24'%3E%3Cpath d='M0.0 12.00 L2.0 12.07 L4.0 12.27 L6.0 12.57 L8.0 12.95 L10.0 13.37 L12.0 13.80 L14.0 14.21 L16.0 14.57 L18.0 14.83 L20.0 14.97 L22.0 14.98 L24.0 14.82 L26.0 14.50 L28.0 14.01 L30.0 13.37 L32.0 12.58 L34.0 11.69 L36.0 10.72 L38.0 9.72 L40.0 8.72 L42.0 7.78 L44.0 6.93 L46.0 6.23 L48.0 5.71 L50.0 5.41 L52.0 5.35 L54.0 5.54 L56.0 5.99 L58.0 6.69 L60.0 7.63 L62.0 8.77 L64.0 10.08 L66.0 11.51 L68.0 13.00 L70.0 14.51 L72.0 15.96 L74.0 17.31 L76.0 18.49 L78.0 19.47 L80.0 20.18 L82.0 20.61 L84.0 20.73 L86.0 20.53 L88.0 20.01 L90.0 19.20 L92.0 18.12 L94.0 16.80 L96.0 15.31 L98.0 13.69 L100.0 12.00 L102.0 10.31 L104.0 8.69 L106.0 7.20 L108.0 5.88 L110.0 4.80 L112.0 3.99 L114.0 3.47 L116.0 3.27 L118.0 3.39 L120.0 3.82 L122.0 4.53 L124.0 5.51 L126.0 6.69 L128.0 8.04 L130.0 9.49 L132.0 11.00 L134.0 12.49 L136.0 13.92 L138.0 15.23 L140.0 16.37 L142.0 17.31 L144.0 18.01 L146.0 18.46 L148.0 18.65 L150.0 18.59 L152.0 18.29 L154.0 17.77 L156.0 17.07 L158.0 16.22 L160.0 15.28 L162.0 14.28 L164.0 13.28 L166.0 12.31 L168.0 11.42 L170.0 10.63 L172.0 9.99 L174.0 9.50 L176.0 9.18 L178.0 9.02 L180.0 9.03 L182.0 9.17 L184.0 9.43 L186.0 9.79 L188.0 10.20 L190.0 10.63 L192.0 11.05 L194.0 11.43 L196.0 11.73 L198.0 11.93 L200.0 12.00' fill='none' stroke='%23C9A86E' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,110px) max(5vw,16px)}
+h2{font-weight:300;font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 18px;text-wrap:balance}
+.lead{font-size:17px;color:var(--soft);max-width:62ch}
+.it{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 26px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:500 13px Montserrat,sans-serif;letter-spacing:.14em;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+h2::before{content:"";display:block;width:96px;height:14px;margin:0 0 20px;background:var(--wave) no-repeat left center/contain}
+.dark h2::before{background-image:var(--wave-l)}
+.wv{display:block;height:16px;background:var(--wave) no-repeat left center/contain}
+.foot .wv{background-image:var(--wave-l)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(246,240,228,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;padding:10px max(5vw,16px);max-width:none}
+.wm{text-decoration:none;text-align:center;line-height:1}
+.wm small{display:block;font-size:9px;letter-spacing:.5em;font-weight:400;margin-left:.5em}
+.wm b{display:block;font-weight:300;font-size:22px;letter-spacing:.42em;margin:4px 0 0 .42em;border-top:1px solid var(--ink);padding-top:4px}
+.top .wm::after{content:"";display:block;width:64px;height:8px;margin:5px auto 0;background:var(--wave) no-repeat center/contain}
+.nav{display:flex;gap:22px;margin-left:auto;font-size:13px;letter-spacing:.06em}
+.nav a{text-decoration:none;padding:12px 0}
+.nav a:hover{color:var(--brass)}
+.bag{border:1px solid var(--ink);background:none;min-height:44px;padding:0 16px;font:400 13px Montserrat,sans-serif;cursor:pointer;color:var(--ink)}
+.bag span{display:inline-block;min-width:20px;margin-left:6px;background:var(--ink);color:var(--bg);border-radius:10px;font-size:11px;padding:1px 6px}
+.lang{font-size:12px;color:var(--soft)}
+@media(max-width:900px){.nav{display:none}.bag{margin-left:auto}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="wm" href="#ust" aria-label="Maison Talay ana sayfa"><small>MAISON</small><b>TALAY</b></a>
+  <nav class="nav" aria-label="Ana menü"><a href="#hikaye">Hikâye</a><a href="#koleksiyonlar">Koleksiyonlar</a><a href="#saba">Huzurunuz</a><a href="#butik">Butik</a><a href="#recharge">Recharge</a><a href="#iletisim">İletişim</a></nav>
+  <span class="lang">TR · EN</span>
+  <button class="bag" id="bagBtn" aria-label="Ön sipariş listesi">Liste<span id="bagN">0</span></button>
+</div></header>
+
+<style>
+.hero{position:relative;background:#e6cdb5;overflow:hidden}
+.hero img{width:100%;height:clamp(520px,68vw,860px);object-fit:cover;object-position:50% 100%}
+.hero .cap{position:absolute;left:max(5vw,16px);top:clamp(28px,4vw,60px);max-width:760px}
+.hero h1{font-weight:300;font-size:clamp(30px,3.5vw,50px);line-height:1.05;margin:0 0 14px;text-wrap:balance}
+.hero p{margin:0 0 26px;font-size:17px;max-width:34ch}
+.hero .en{font-size:14px;color:#4b4036;margin:-14px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:600px){.hero img{height:auto;aspect-ratio:1600/1269}.hero .cap{position:static;padding:28px 16px 36px;background:var(--bg)}}
+</style>
+<section class="hero" id="ust">
+  <img src="img/hero.jpg" alt="Fasetli şeffaf cam Saba difüzörleri, pirinç kapak ve siyah çubuklarla traverten raf üzerinde" width="1600" height="1269">
+  <div class="cap">
+    <h1>Yedi koku. Yedi hikâye.<br>Sizin huzurunuz hangisi?</h1>
+    <span class="wv" aria-hidden="true" style="width:180px;margin:0 0 22px"></span>
+    <p class="en it">Herkesin bir huzur kokusu var.</p>
+    <p>Maison Talay, Anadolu’nun kelimelerini ve duygusal mirasını modern parfümeriyle buluşturan bir ev parfümü evidir.</p>
+    <div class="cta"><a class="btn" href="#koleksiyonlar">KOLEKSİYONLARI KEŞFET</a><a class="btn o" href="#saba">HUZURUNUZU BULUN</a></div>
+  </div>
+</section>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+.story blockquote{margin:0;font-size:clamp(24px,2.8vw,34px);line-height:1.3;color:var(--ink)}
+.story blockquote span{display:block;font-family:Montserrat,sans-serif;font-style:normal;font-size:13px;letter-spacing:.1em;color:var(--brass);margin-top:18px}
+.story p{margin:0 0 16px}
+.river{border-left:1px solid var(--brass);padding-left:22px;margin-top:26px}
+@media(max-width:800px){.story{grid-template-columns:1fr}}
+</style>
+<section class="band" id="hikaye"><div class="wrap story">
+  <div>
+    <h2>Bir kokunun peşinden</h2>
+    <p class="lead">Bazı kokular yalnızca duyulmaz, hatırlanır. Maison Talay, bir rakip ürün incelemesinde yapılan bir keşifle doğdu: bir yüzey temizleyici esansı, tüketiciler arasında “Kâbe kokusu” olarak anılıyordu.</p>
+    <p>Bir koku bu kadar güçlü bir anlam taşıyabiliyorsa, çocukluğumuza ait bir anıyı, özlediğimiz bir evi, sevdiklerimizle kurduğumuz bir sofrayı yeniden hissettiren kokular yaratamaz mıydık? Maison Talay, kokunun bu görünmeyen gücünden doğdu.</p>
+    <div class="river">
+      <p><b style="font-weight:500">Talay</b>, Türkçede büyük deniz, büyük nehir demektir. Markaya adını soyadımdan, Talaylı'dan verdim.</p>
+      <p>Her duygunun kokusu bir nehirdir. Talay, hepsinin aktığı büyük denizdir.</p>
+      <p style="margin:0">Şişelerimizi bu nehirde süzülen birer <b style="font-weight:500">kayık</b> gibi tasarladım: geniş, alçak gövde teknedir; fasetler suyun üzerindeki ışık kırılmalarıdır; siyah çubuklar kokuyu odaya taşıyan küreklerdir. Yedi kayık, aynı nehirde aynı büyük denize akar.</p>
+    </div>
+  </div>
+  <blockquote class="it">“Rakipler koku notalarını satıyor; biz kokunun insanda uyandırdığı anlamı.”<span>MAISON TALAY · İSTANBUL</span></blockquote>
+</div></section>
+
+<style>
+.dark{background:var(--dk);color:#efe6d4}
+.dark .lead{color:#bfb3a0}
+.coltabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 30px}
+.coltabs button{min-height:44px;padding:0 20px;border:1px solid #6d604f;background:none;color:#efe6d4;font:400 13px Montserrat,sans-serif;letter-spacing:.1em;cursor:pointer}
+.coltabs button[aria-pressed=true]{background:var(--lb);border-color:var(--lb);color:#141414}
+.colimg{border:1px solid #2e2a25;margin-bottom:30px}
+.scents{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1px;background:#3a342c;border:1px solid #3a342c}
+.sc{background:var(--dk);padding:26px 22px 28px}
+.sc h3{margin:0;font-weight:300;font-size:26px;letter-spacing:.24em}
+.sc .tag{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:var(--lb);margin:2px 0 14px}
+.sc p{margin:0 0 12px;font-size:14px;color:#cfc4b2}
+.sc .n{font-size:12px;letter-spacing:.06em;color:#efe6d4;border-top:1px solid #3a342c;padding-top:12px}
+.sc .lim{display:inline-block;font-size:11px;letter-spacing:.08em;border:1px solid #6d604f;padding:2px 8px;margin-bottom:10px;color:#cfc4b2}
+</style>
+<section class="band dark" id="koleksiyonlar"><div class="wrap">
+  <h2>İki koleksiyon, yedi koku</h2>
+  <p class="lead">Collection Signature: hayatın içindeki tanıdık duygular; şeffaf fasetli camda. Collection Célébration: hatırlanmaya değer anlar; siyah fasetli camda.</p>
+  <p class="it" style="font-size:22px;color:var(--lb);margin:4px 0 0">Her şişe, Talay’ın üzerinde süzülen bir kayıktır.</p>
+  <div class="coltabs" role="group" aria-label="Koleksiyon seç">
+    <button data-c="sig" aria-pressed="true">COLLECTION SIGNATURE</button>
+    <button data-c="cel" aria-pressed="false">COLLECTION CÉLÉBRATION</button>
+  </div>
+  <img class="colimg" id="colImg" src="img/row_saba.jpg" alt="Collection Signature ürün ailesi: Saba difüzör, grand difüzör, oda kokusu spreyi ve recharge" width="1400" height="430">
+  <div class="scents" id="scents"></div>
+</div></section>
+
+<style>
+.saba{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.saba .pic{background:#e9d3bd}
+.pyr{display:grid;gap:0;margin:24px 0 28px;border-top:1px solid var(--line)}
+.pyr div{display:grid;grid-template-columns:12.5em 1fr;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pyr dt{font-size:12px;letter-spacing:.12em;color:var(--brass);padding-top:2px}
+.pyr dd{margin:0}
+.moments{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.moments li{border:1px solid var(--line);padding:6px 14px;font-size:13px}
+@media(max-width:800px){.saba{grid-template-columns:1fr}}
+</style>
+<section class="band" id="saba"><div class="wrap saba">
+  <div class="pic"><img src="img/saba_grand.jpg" alt="Grand Diffuseur 2500 ml, fasetli şeffaf cam" width="630" height="740"></div>
+  <div>
+    <h2>Sizin huzurunuz <span class="it" style="color:var(--brass)">hangisi?</span></h2>
+    <p class="lead">Her kokumuz bir duyguyu sahiplenir. Kendinize en yakın cümleyi seçin; kokunuz o.</p>
+    <dl class="pyr">
+      <div><dt>SABA · YENİLENME</dt><dd>“Yeni bir başlangıca ihtiyacım var.”</dd></div>
+      <div><dt>SILA · AİDİYET</dt><dd>“Kendimi evimde hissetmek istiyorum.”</dd></div>
+      <div><dt>NİNNİ · GÜVEN</dt><dd>“Kendime sakin ve güvenli bir alan yaratmak istiyorum.”</dd></div>
+      <div><dt>SOFRA · BİRLİKTELİK</dt><dd>“Sevdiklerimle geçirdiğim anlar değerli.”</dd></div>
+      <div><dt>BEREKET · PAYLAŞIM</dt><dd>“Güzel anlar paylaştıkça çoğalır.”</dd></div>
+      <div><dt>HAZAN · DİNGİNLİK</dt><dd>“Hayatın hızından uzaklaşmak istiyorum.”</dd></div>
+      <div><dt>AYAZ · BERRAKLIK</dt><dd>“Ferahlamak ve zihnimi tazelemek istiyorum.”</dd></div>
+    </dl>
+    <a class="btn" href="#butik">BUTİKTE SEÇ</a>
+  </div>
+</div></section>
+
+<style>
+.shop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.shop .stage{background:#fff;border:1px solid var(--line);padding:20px}
+.lbl{display:block;font-size:12px;letter-spacing:.12em;color:var(--soft);margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips button{min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;font:400 14px Montserrat,sans-serif;cursor:pointer;color:var(--ink)}
+.chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.fmt{display:grid;gap:0;border-top:1px solid var(--line);margin-bottom:24px}
+.fmt label{display:grid;grid-template-columns:24px 1fr auto;gap:12px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.fmt input{width:18px;height:18px;accent-color:#141414;margin:0}
+.fmt small{display:block;color:var(--soft);font-size:12px}
+.fmt .pr{white-space:nowrap;font-weight:400}
+.buy{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.total{font-size:clamp(28px,3vw,36px);font-weight:300;white-space:nowrap}
+.msg{min-height:24px;font-size:14px;color:var(--brass);margin-top:12px}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+@media(max-width:800px){.shop{grid-template-columns:1fr}}
+</style>
+<section class="band" id="butik" style="background:var(--sand)"><div class="wrap">
+  <h2>Butik</h2>
+  <p class="lead" style="margin-bottom:34px">Kokunu ve formunu seç. Tüm difüzörler pirinç kapak ve siyah çubuklarla, kutulu gönderilir.</p>
+  <div class="shop">
+    <div class="stage"><img id="shopImg" src="img/saba.jpg" alt="Seçilen koku ailesi" width="1400" height="700"></div>
+    <div>
+      <span class="lbl">KOKU</span>
+      <div class="chips" id="scentChips" role="group" aria-label="Koku seç"></div>
+      <span class="lbl">FORM</span>
+      <div class="fmt" id="fmt" role="radiogroup" aria-label="Form seç"></div>
+      <div class="buy"><span class="total" id="total">2.250 TL</span><button class="btn" id="addBtn">LİSTEYE EKLE</button></div>
+      <div class="msg" id="msg" aria-live="polite"></div>
+      <p class="note">Lansman döneminde satış ön sipariş listesiyle yapılır; ödeme ve kargo bilgisi e-postayla iletilir.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(20px,3vw,40px);margin-top:34px}
+.rc div{border-top:1px solid var(--brass);padding-top:18px}
+.rc b{display:block;font-weight:300;font-size:34px;line-height:1.1;margin-bottom:6px}
+.rc p{margin:0;font-size:15px;color:#cfc4b2}
+</style>
+<section class="band dark" id="recharge"><div class="wrap">
+  <h2>Şişe kalır, koku yenilenir.</h2>
+  <p class="lead">Fasetli cam şişeler evin bir parçası olarak kalsın diye tasarlandı. Recharge 1000 ml ile difüzörünü yeniden doldurursun; yeni şişe, yeni ambalaj gerekmez.</p>
+  <div class="rc">
+    <div><b>1000 ml</b><p>Tek recharge boyutu: 200 ml difüzörü beş kez doldurur.</p></div>
+    <div><b>7.500 TL</b><p>Beş adet 200 ml difüzör yerine tek recharge; daha az cam, daha az kutu.</p></div>
+    <div><b>Yedi koku</b><p>Collection Signature ve Célébration'ın tüm kokularında.</p></div>
+  </div>
+</div></section>
+
+<style>
+.gift{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,70px);align-items:center}
+.gift img{border:1px solid var(--line)}
+@media(max-width:800px){.gift{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap gift">
+  <img src="img/kutu.jpg" alt="Maison Talay krem ve siyah hediye kutuları, pirinç yaldızlı logo" width="1400" height="788" loading="lazy">
+  <div>
+    <h2>Kutusunu açmak da bir ritüel</h2>
+    <p class="lead">Kalın krem karton, pirinç yaldız logo, içte siyah kadife yuva. Her kutuda, kokunun hikâyesini anlatan küçük bir kart.</p>
+    <p class="lead">Hediye notunu sipariş sırasında ekle; el yazısıyla karta geçirelim.</p>
+  </div>
+</div></section>
+
+<style>
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:start}
+.where ul{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid var(--line)}
+.where li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.where li span{color:var(--soft);font-size:14px}
+form{display:grid;gap:14px}
+form label{font-size:12px;letter-spacing:.1em;color:var(--soft);display:grid;gap:6px}
+input,textarea,select{font:300 16px Montserrat,sans-serif;padding:12px 14px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:46px;width:100%}
+textarea{min-height:110px;resize:vertical}
+@media(max-width:800px){.where{grid-template-columns:1fr}}
+</style>
+<section class="band" id="iletisim" style="background:var(--sand)"><div class="wrap where">
+  <div>
+    <img src="img/raf.jpg" alt="Beymen ve Boyner mağazalarında Maison Talay köşesinin konsept görünümü" width="1400" height="875" loading="lazy" style="border:1px solid var(--line)">
+    <h2 style="margin-top:30px">Nerede bulunur</h2>
+    <ul>
+      <li>maisontalay.com <span>Türkiye geneli kargo</span></li>
+      <li>Beymen <span>Maison Talay köşesi · tüm koleksiyon</span></li>
+      <li>Boyner <span>Collection Signature</span></li>
+      <li>Kurumsal ve otel <span>Grand Diffuseur, özel koku</span></li>
+      <li>EMEA ihracat <span>Körfez ve Avrupa distribütörlüğü</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Bize yaz</h2>
+    <p class="lead">Kurumsal hediye, otel ve ihracat talepleri ya da sadece hangi kokunun sana göre olduğu.</p>
+    <form id="cf" novalidate>
+      <label>AD SOYAD<input id="fn" autocomplete="name" required></label>
+      <label>E-POSTA<input id="fe" type="email" autocomplete="email" required></label>
+      <label>KONU<select id="fs"><option>Kokular hakkında</option><option>Kurumsal hediye</option><option>Otel / mekân</option><option>İhracat ve distribütörlük</option></select></label>
+      <label>MESAJ<textarea id="fm"></textarea></label>
+      <button class="btn" type="submit">GÖNDER</button>
+      <div class="msg" id="cmsg" aria-live="polite"></div>
+    </form>
+  </div>
+</div></section>
+
+<style>
+.foot{background:var(--dk);color:#cfc4b2;padding:56px max(5vw,16px) 30px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:36px}
+.foot .wm{color:#efe6d4}.foot .wm b{border-color:#efe6d4}
+.foot .wm i{display:block;font-style:normal;font-size:9px;letter-spacing:.32em;margin-top:6px;border-top:1px solid #efe6d4;padding-top:5px}
+.foot h4{font-weight:500;font-size:12px;letter-spacing:.14em;color:var(--lb);margin:0 0 12px}
+.foot p,.foot a{font-size:14px;margin:0 0 8px;display:block;text-decoration:none}
+.foot .nl{display:flex;gap:8px;margin-top:10px}
+.foot .nl input{background:#1f1d1a;border-color:#3a342c;color:#efe6d4}
+.foot .nl button{min-height:46px;padding:0 16px;background:var(--lb);border:0;font:500 12px Montserrat,sans-serif;letter-spacing:.1em;cursor:pointer;color:#141414}
+.fine{max-width:1240px;margin:40px auto 0;border-top:1px solid #3a342c;padding-top:18px;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="wm" href="#ust" style="display:inline-block"><small>MAISON</small><b>TALAY</b><i>PARFUMS D'INTÉRIEUR</i></a>
+      <span class="wv" aria-hidden="true" style="width:150px;margin-top:18px"></span>
+      <p class="it" style="font-size:20px;margin-top:22px;color:#efe6d4">Herkesin bir huzur kokusu var.</p>
+    </div>
+    <div>
+      <h4>KEŞFET</h4>
+      <a href="#hikaye">Hikâye</a><a href="#koleksiyonlar">Koleksiyonlar</a><a href="#butik">Butik</a><a href="#recharge">Recharge</a>
+      <a href="https://www.instagram.com/maisontalay/">Instagram · @maisontalay</a>
+    </div>
+    <div>
+      <h4>İLK DUYAN OL</h4>
+      <p>Célébration kokuları sınırlı üretilir. Çıkış tarihlerini e-postayla haber verelim.</p>
+      <form class="nl" id="nl"><input type="email" id="ne" aria-label="E-posta adresi" placeholder="E-posta adresin" autocomplete="email"><button type="submit">KATIL</button></form>
+      <div class="msg" id="nmsg" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="fine"><span>© 2026 Maison Talay · İstanbul</span><span>Bu site, Marmara Üniversitesi Stratejik Marka Yönetimi dersi için hazırlanmış bir marka projesidir. Görseller konsept tasarımdır.</span></div>
+</footer>
+
+<script>
+{
+const S=[
+ {k:'Saba',c:'sig',t:'yenilenme ve ferahlık',d:'Sabahın ilk ışıkları, hafif bir esinti ve yeni başlangıçlar.',n:'Damask gülü · Ud · Amber · Beyaz misk'},
+ {k:'Sıla',c:'sig',t:'özlem ve aidiyet',d:'İnsanın kendini ait hissettiği yere, eve dönüş duygusu.',n:'Temiz çamaşır · Sabun · Limon kolonyası'},
+ {k:'Ninni',c:'sig',t:'şefkat ve güven',d:'Çocukluğun sıcaklığı, korunma hissi ve dinginlik.',n:'Pudra · Süt · Pamuk'},
+ {k:'Sofra',c:'sig',t:'birliktelik ve paylaşım',d:'Sevdiklerimizle aynı masada buluşmanın sıcaklığı.',n:'Taze kek · Tarçın · Limon kolonyası'},
+ {k:'Bereket',c:'cel',t:'bolluk ve şükran',d:'Kutlamalar, paylaşılan mutluluklar ve çoğalan güzellikler.',n:'Kolonya · Şerbet · Gül',w:'Kutlamalar ve hediye'},
+ {k:'Hazan',c:'cel',t:'dinginlik ve dönüşüm',d:'Sonbaharın renkleri, yavaşlayan zaman ve içe dönüş.',n:'Kuru yaprak · Balkabağı · Karamel',w:'Sonbahar'},
+ {k:'Ayaz',c:'cel',t:'berraklık ve tazelik',d:'Kış sabahlarının serinliği ve doğanın sessizliği.',n:'Çam · Karanfil · Portakal kabuğu · Tarçın',w:'Kış · yılbaşı'}];
+const F=[
+ {id:'d120',n:'Diffuseur',v:'120 ml',p:2250},{id:'d200',n:'Diffuseur',v:'200 ml',p:3250},{id:'d500',n:'Diffuseur',v:'500 ml',p:6500},
+ {id:'g',n:'Grand Diffuseur',v:'2500 ml',p:22500},{id:'s',n:"Spray d'intérieur",v:'400 ml · oda kokusu spreyi',p:2750},{id:'r',n:'Recharge',v:'1000 ml',p:7500}];
+const tl=x=>x.toLocaleString('tr-TR')+' TL';
+const $=id=>document.getElementById(id);
+const IMG={sig:['img/row_saba.jpg','Collection Signature ürün ailesi: şeffaf fasetli cam'],cel:['img/row_hazan.jpg','Collection Célébration ürün ailesi: siyah fasetli cam']};
+
+function showCol(c){
+  document.querySelectorAll('.coltabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+  $('colImg').src=IMG[c][0];$('colImg').alt=IMG[c][1];
+  $('scents').innerHTML=S.filter(s=>s.c===c).map(s=>`<article class="sc">${s.w?`<span class="lim">SINIRLI · ${s.w}</span>`:''}<h3>${s.k.toLocaleUpperCase("tr-TR")}</h3><div class="tag">${s.t}</div><p>${s.d}</p><div class="n">${s.n}</div></article>`).join('');
+}
+document.querySelectorAll('.coltabs button').forEach(b=>b.addEventListener('click',()=>showCol(b.dataset.c)));
+showCol('sig');
+
+let cur={s:'Saba',f:'d120'},bag=[];
+try{bag=JSON.parse(localStorage.getItem('mt_bag')||'[]')}catch(e){bag=[]}
+function renderShop(){
+  $('scentChips').innerHTML=S.map(s=>`<button data-s="${s.k}" aria-pressed="${s.k===cur.s}">${s.k}</button>`).join('');
+  $('fmt').innerHTML=F.map(f=>`<label><input type="radio" name="fmt" value="${f.id}" ${f.id===cur.f?'checked':''}><span>${f.n}<small>${f.v}</small></span><span class="pr">${tl(f.p)}</span></label>`).join('');
+  const c=S.find(s=>s.k===cur.s).c;
+  $('shopImg').src=c==='sig'?'img/saba.jpg':'img/hazan.jpg';
+  $('shopImg').alt=(c==='sig'?'Şeffaf':'Siyah')+' fasetli cam difüzör ailesi';
+  $('total').textContent=tl(F.find(f=>f.id===cur.f).p);
+  $('bagN').textContent=bag.length;
+}
+$('scentChips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur.s=b.dataset.s;$('msg').textContent='';renderShop()});
+$('fmt').addEventListener('change',e=>{cur.f=e.target.value;$('msg').textContent='';renderShop()});
+$('addBtn').addEventListener('click',()=>{
+  const f=F.find(x=>x.id===cur.f);bag.push(cur.s+' · '+f.n+' '+f.v.split(' ·')[0]);
+  try{localStorage.setItem('mt_bag',JSON.stringify(bag))}catch(e){}
+  $('msg').textContent=cur.s+' '+f.n+' '+f.v.split(' ·')[0]+' ön sipariş listene eklendi.';renderShop();
+});
+$('bagBtn').addEventListener('click',()=>{
+  location.hash='butik';
+  $('msg').textContent=bag.length?'Listende: '+bag.join(', '):'Listen henüz boş.';
+});
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{cur.s=a.dataset.pick;renderShop()}));
+renderShop();
+
+$('cf').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!$('fn').value.trim()||!/\S+@\S+\.\S+/.test($('fe').value)){$('cmsg').textContent='Lütfen adını ve geçerli bir e-posta adresi yaz.';return}
+  $('cmsg').textContent='Teşekkürler, '+$('fn').value.trim().split(' ')[0]+'. Mesajın alındı; en kısa sürede dönüş yapacağız.';e.target.reset();
+});
+$('nl').addEventListener('submit',e=>{
+  e.preventDefault();
+  $('nmsg').textContent=/\S+@\S+\.\S+/.test($('ne').value)?'Listeye eklendin. İlk Célébration haberi senin.':'Geçerli bir e-posta adresi yaz.';
+});
+}
+</script>
+</body>
+</html>
